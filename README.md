@@ -40,7 +40,7 @@
     &nbsp;
     <a href="https://www.microsoft.com/en-us/security/business/microsoft-purview" target="_blank"><img src="https://www.eliadis.com/wp-content/uploads/2019/10/Microsoft-Pureview.png" height="45" style="vertical-align: middle;" alt="Microsoft Purview" /></a>
     &nbsp;
-    <a href="https://www.rapid7.com/" target="_blank"><img src="https://companieslogo.com/img/orig/RPD-d8fbf4f2.png?t=1741876775" height="45" style="vertical-align: middle;" alt="Rapid7" /></a>
+    <a href="https://www.rapid7.com/products/insightvm/" target="_blank"><img src="https://companieslogo.com/img/orig/RPD-d8fbf4f2.png?t=1741876775" height="45" style="vertical-align: middle;" alt="Rapid7 InsightVM" /></a>
     &nbsp;
     <a href="https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Microsoft_Office_SharePoint_(2019%E2%80%932025).svg/3840px-Microsoft_Office_SharePoint_(2019%E2%80%932025).svg.png" height="45" style="vertical-align: middle;" alt="SharePoint" /></a>
     &nbsp;
