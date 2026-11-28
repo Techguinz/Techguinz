@@ -60,8 +60,7 @@
     &nbsp;
     <a href="https://neocities.org/" target="_blank"><img src="https://images.seeklogo.com/logo-png/49/1/neocities-logo-png_seeklogo-491879.png" height="45" style="vertical-align: middle;" alt="Neocities" /></a>
     &nbsp;
-    <a href="https://learn.microsoft.com/en-us/entra/" target="_blank"><img src="https://images.seeklogo.com/logo-png/52/1/microsoft-entra-id-logo-png_seeklogo-523357.png" height="45" style="vertical-align: middle;" alt="Microsoft Entra" /></a>
-    &nbsp;
+
     <a href="https://learn.microsoft.com/en-us/mem/intune/user-help/enroll-device-android-company-portal" target="_blank"><img src="https://workspace-it.com/wp-content/uploads/2024/12/Intune-company-portal_tiny.jpg" height="45" style="vertical-align: middle;" alt="Company Portal" /></a>
     &nbsp;
     <a href="https://www.samba.org/" target="_blank"><img src="https://files.catbox.moe/kq4jq2.png" height="45" style="vertical-align: middle;" alt="Samba" /></a>
